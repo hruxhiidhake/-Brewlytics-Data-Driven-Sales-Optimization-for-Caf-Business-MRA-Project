@@ -26,15 +26,50 @@ This project analyzes POS transaction data to:
 
 ## Dataset & Overview
 
+https://github.com/hruxhiidhake/-Brewlytics-Data-Driven-Sales-Optimization-for-Caf-Business-MRA-Project/blob/main/Cafe_Data_MRA.xlsx
+
 The dataset includes transaction-level data with the following features:
 
-Date → Transaction date
-Bill Number → Unique transaction ID
-Item Description → Product sold
-Time → Time of purchase
-Quantity → Number of items sold
-Rate → Price per unit
-Tax → Applied tax
-Discount → Discount applied
-Total → Final transaction value
-Category → Product category (e.g., beverage, snack)
+- Date → Transaction date
+- Bill Number → Unique transaction ID
+- Item Description → Product sold
+- Time → Time of purchase
+- Quantity → Number of items sold
+- Rate → Price per unit
+- Tax → Applied tax
+- Discount → Discount applied
+- Total → Final transaction value
+- Category → Product category (e.g., beverage, snack)
+
+## Key KPIs & Insights
+
+- Sales Performance
+Identified top revenue-generating items and categories
+Highlighted low-performing items for potential removal or repositioning
+
+- Customer Behavior
+Peak sales observed during specific time intervals (rush hours)
+Customers show preference for certain categories (e.g., beverages/snacks combos)
+
+- Pricing & Discounts
+Discounts increase sales volume but may reduce overall margins if not optimized
+Certain products are price-sensitive, while others show stable demand
+
+- Operational Insights
+High sales concentration in specific hours suggests staff optimization opportunities
+Category-level trends help improve inventory planning
+
+## Python File 
+
+https://github.com/hruxhiidhake/-Brewlytics-Data-Driven-Sales-Optimization-for-Caf-Business-MRA-Project/blob/main/MRA.ipynb
+
+## Business Impact
+
+- Improved menu strategy → Focus on high-performing items
+- Better pricing decisions → Optimized revenue and margins
+- Enhanced customer targeting → Personalized promotions
+- Operational efficiency → Better staffing and inventory planning
+
+## Business Report
+
+https://github.com/hruxhiidhake/-Brewlytics-Data-Driven-Sales-Optimization-for-Caf-Business-MRA-Project/blob/main/MRA%20New-2.pdf
